@@ -1,0 +1,122 @@
+{
+  "date": "20261128",
+  "questions": [
+    {
+      "qId": "q1",
+      "category": {
+        "ko": "전통 악기",
+        "en": "Traditional Instruments",
+        "ja": "伝統楽器"
+      },
+      "question": {
+        "ko": "한국의 전통 악기 중 두 현을 가진 활로 켜는 악기는 무엇인가요?",
+        "en": "Which Korean traditional instrument is a two-stringed bowed fiddle?",
+        "ja": "韓国の伝統楽器で二弦の弓で弾く楽器は何ですか？"
+      },
+      "options": [
+        {
+          "ko": "가야금",
+          "en": "Gayageum",
+          "ja": "カヤグム",
+          "isCorrect": false
+        },
+        {
+          "ko": "해금",
+          "en": "Haegeum",
+          "ja": "ヘグム",
+          "isCorrect": true
+        },
+        {
+          "ko": "거문고",
+          "en": "Geomungo",
+          "ja": "コムンゴ",
+          "isCorrect": false
+        },
+        {
+          "ko": "아쟁",
+          "en": "Ajaeng",
+          "ja": "アジェン",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "qId": "q2",
+      "category": {
+        "ko": "일본 예술",
+        "en": "Japanese Arts",
+        "ja": "日本の芸術"
+      },
+      "question": {
+        "ko": "꽃꽂이 예술을 일본어로 무엇이라고 하나요?",
+        "en": "What is the Japanese art of flower arranging called?",
+        "ja": "花を生ける日本の芸術は何と呼ばれますか？"
+      },
+      "options": [
+        {
+          "ko": "이케바나",
+          "en": "Ikebana",
+          "ja": "生け花",
+          "isCorrect": true
+        },
+        {
+          "ko": "분재",
+          "en": "Bonsai",
+          "ja": "盆栽",
+          "isCorrect": false
+        },
+        {
+          "ko": "종이접기",
+          "en": "Origami",
+          "ja": "折り紙",
+          "isCorrect": false
+        },
+        {
+          "ko": "우키요에",
+          "en": "Ukiyo-e",
+          "ja": "浮世絵",
+          "isCorrect": false
+        }
+      ]
+    },
+    {
+      "qId": "q3",
+      "category": {
+        "ko": "천문학",
+        "en": "Astronomy",
+        "ja": "天文学"
+      },
+      "question": {
+        "ko": "태양계에서 공전 주기(년)가 가장 긴 행성은 무엇인가요?",
+        "en": "Which planet in the Solar System has the longest orbital period (year)?",
+        "ja": "太陽系で公転周期（年）が最も長い惑星はどれですか？"
+      },
+      "options": [
+        {
+          "ko": "수성",
+          "en": "Mercury",
+          "ja": "水星",
+          "isCorrect": false
+        },
+        {
+          "ko": "금성",
+          "en": "Venus",
+          "ja": "金星",
+          "isCorrect": false
+        },
+        {
+          "ko": "지구",
+          "en": "Earth",
+          "ja": "地球",
+          "isCorrect": false
+        },
+        {
+          "ko": "해왕성",
+          "en": "Neptune",
+          "ja": "海王星",
+          "isCorrect": true
+        }
+      ]
+    }
+  ]
+}
