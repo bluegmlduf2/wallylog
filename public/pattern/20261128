@@ -1,0 +1,45 @@
+{
+  "day": 74,
+  "patterns": [
+    {
+      "pId": "1",
+      "pattern": "I'd be happy to [verb phrase]",
+      "meaning": "기꺼이 ~하다 / ~해 드리겠습니다",
+      "meaning_ja": "喜んで〜する / 〜させていただきます",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "I'd be happy to help you with your luggage.",
+          "translation": "짐 들어드리는 것 기꺼이 도와드릴게요.",
+          "translation_ja": "お荷物をお持ちするのを喜んでお手伝いします。"
+        },
+        {
+          "eId": "2",
+          "sentence": "I'd be happy to pick you up from the airport.",
+          "translation": "공항까지 마중 나가 드릴게요.",
+          "translation_ja": "空港までお迎えに行くのを喜んでお引き受けします。"
+        }
+      ]
+    },
+    {
+      "pId": "2",
+      "pattern": "I'm planning to [verb phrase]",
+      "meaning": "~할 계획입니다 / ~하려고 합니다",
+      "meaning_ja": "〜する予定です / 〜しようと思っています",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "I'm planning to visit my parents this weekend.",
+          "translation": "이번 주말에 부모님 뵈러 갈 계획이에요.",
+          "translation_ja": "今週末、両親を訪ねる予定です。"
+        },
+        {
+          "eId": "2",
+          "sentence": "I'm planning to start a new hobby next month.",
+          "translation": "다음 달에 새 취미를 시작할 생각이에요.",
+          "translation_ja": "来月、新しい趣味を始めようと思っています。"
+        }
+      ]
+    }
+  ]
+}
