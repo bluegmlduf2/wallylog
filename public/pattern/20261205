@@ -1,0 +1,45 @@
+{
+  "day": 75,
+  "patterns": [
+    {
+      "pId": "1",
+      "pattern": "I'm supposed to [verb phrase]",
+      "meaning": "~해야 한다, ~하기로 되어 있다 (약속, 규정, 기대에 따른 의무나 예정)",
+      "meaning_ja": "～することになっている、～しなければならない（約束、規則、期待に基づく義務や予定）",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "I'm supposed to meet my friend at 3 PM.",
+          "translation": "저는 3시에 친구를 만나기로 되어 있어요.",
+          "translation_ja": "私は午後3時に友達と会うことになっています。"
+        },
+        {
+          "eId": "2",
+          "sentence": "I'm supposed to finish this report by Friday.",
+          "translation": "저는 금요일까지 이 보고서를 끝내야 해요.",
+          "translation_ja": "私は金曜日までにこのレポートを仕上げなければなりません。"
+        }
+      ]
+    },
+    {
+      "pId": "2",
+      "pattern": "I ended up [verb-ing]",
+      "meaning": "결국 ~하게 되다, ~하고 말았다 (의도하지 않은 결과나 상황의 변화)",
+      "meaning_ja": "結局～することになる、～してしまう（意図しない結果や状況の変化）",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "I ended up staying late at the office yesterday.",
+          "translation": "어제 결국 사무실에 늦게까지 남게 됐어요.",
+          "translation_ja": "昨日は結局、オフィスに遅くまで残ることになりました。"
+        },
+        {
+          "eId": "2",
+          "sentence": "We ended up ordering pizza because the restaurant was closed.",
+          "translation": "식당이 문을 닫아서 결국 피자를 시켜 먹었어요.",
+          "translation_ja": "レストランが閉まっていたので、結局ピザを注文することになりました。"
+        }
+      ]
+    }
+  ]
+}
