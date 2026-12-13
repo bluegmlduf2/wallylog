@@ -1,0 +1,45 @@
+{
+  "day": 76,
+  "patterns": [
+    {
+      "pId": "1",
+      "pattern": "I'm all for [noun/gerund]",
+      "meaning": "어떤 생각이나 제안을 강력히 지지하거나 찬성함을 나타냄",
+      "meaning_ja": "ある考えや提案を強く支持・賛成することを表す",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "I'm all for trying that new Mexican restaurant downtown.",
+          "translation": "시내에 있는 그 새로운 멕시코 식당을 시도해보는 건 완전 찬성이야.",
+          "translation_ja": "ダウンタウンにあるあの新しいメキシコ料理店を試すのは大賛成だ。"
+        },
+        {
+          "eId": "2",
+          "sentence": "I'm all for taking a short break before we continue the meeting.",
+          "translation": "회의를 계속하기 전에 잠깐 쉬는 건 적극 찬성이야.",
+          "translation_ja": "会議を続ける前に少し休憩を取るのは大賛成だ。"
+        }
+      ]
+    },
+    {
+      "pId": "2",
+      "pattern": "It never hurts to [verb]",
+      "meaning": "어떤 행동을 하는 것이 해가 되지 않고 오히려 도움이 될 수 있음을 나타냄",
+      "meaning_ja": "ある行動をとることは害にならず、むしろ役立つ可能性があることを表す",
+      "examples": [
+        {
+          "eId": "1",
+          "sentence": "It never hurts to double-check your work before submitting it.",
+          "translation": "제출하기 전에 작업을 한 번 더 확인해두면 나쁠 건 없어.",
+          "translation_ja": "提出前に仕事をダブルチェックしておいて損はない。"
+        },
+        {
+          "eId": "2",
+          "sentence": "It never hurts to ask for a discount when buying in bulk.",
+          "translation": "대량 구매할 때 할인을 요청해봐서 나쁠 건 없지.",
+          "translation_ja": "まとめ買いをするときに値引きを頼んでみて損はない。"
+        }
+      ]
+    }
+  ]
+}
